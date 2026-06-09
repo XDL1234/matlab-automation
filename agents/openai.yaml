@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "MATLAB Automation"
+  short_description: "MATLAB 环境检测、运行调试与报告记忆流程"
+  default_prompt: "Use $matlab-automation to run and debug this MATLAB project with saved environment detection and report memory."
